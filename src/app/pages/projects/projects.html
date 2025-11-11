@@ -1,0 +1,35 @@
+<div class="projects-layout">
+  <!-- Left intro -->
+  <section class="card" style="padding:26px;">
+    <h1 class="h1">Projects</h1>
+    <p class="lead">Over the past few years, I’ve built AI and full-stack apps. Here are the highlights.</p>
+    <a class="btn" href="mailto:kishangopale09@gmail.com">Get in touch <i class="fa-solid fa-arrow-right"></i></a>
+  </section>
+
+  <!-- Right scrollable (featured + list) -->
+  <section class="right-scroll">
+    <!-- Featured project: AI Support App -->
+    <div class="card project-card" style="padding:20px; background:#ecebff33;">
+      <div style="margin-bottom:6px">
+        <span class="pill">Java</span>
+        <span class="pill">LangChain4j</span>
+        <span class="pill">Spring Boot</span>
+        <span class="pill">Quarkus</span>
+        <span class="pill">RAG</span>
+      </div>
+      <h2 class="h2">AI-Powered Customer Support Application</h2>
+      <div class="project-thumb"></div>
+      <p class="lead">
+        Retrieves T&C using RAG, executes Java tool methods, and chats via LLMs to automate support.
+      </p>
+      <a class="btn" href="https://github.com/KishanGopale/AI-Powered-Customer-Support-Application" target="_blank">
+        View Project <i class="fa-solid fa-arrow-right"></i>
+      </a>
+    </div>
+
+    <!-- Other projects -->
+    <app-project-card *ngFor="let p of projects"
+      [title]="p.title" [desc]="p.desc" [tags]="p.tags" [link]="p.link">
+    </app-project-card>
+  </section>
+</div>

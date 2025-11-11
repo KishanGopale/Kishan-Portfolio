@@ -1,0 +1,32 @@
+<section class="card" style="padding:26px">
+  <h1 class="h1">Resume</h1>
+
+  <h2 class="h2">Contact</h2>
+  <p class="lead">
+    <a [href]="'mailto:'+contact.email">{{contact.email}}</a> • {{contact.phone}} •
+    <a [href]="contact.github" target="_blank">GitHub</a> •
+    <a [href]="contact.linkedin" target="_blank">LinkedIn</a>
+  </p>
+
+  <h2 class="h2" style="margin-top:18px">Skills</h2>
+  <div style="margin:8px 0 16px">
+    <span class="pill" *ngFor="let s of skills">{{s}}</span>
+  </div>
+
+  <h2 class="h2">Education</h2>
+  <div *ngFor="let e of education" style="padding:14px 0; border-bottom:1px solid #eee">
+    <div style="display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap">
+      <strong>{{e.title}}</strong>
+      <span class="small">{{e.period}}</span>
+    </div>
+    <p class="lead" style="margin:6px 0 0">{{e.detail}}</p>
+  </div>
+
+  <h2 class="h2" style="margin-top:18px">Certifications</h2>
+  <ul class="lead" style="margin-top:8px">
+    <li *ngFor="let c of certifications">
+      <ng-container *ngIf="c.proof; else plain">{{c.name}} — <a [href]="c.proof" target="_blank">Verify</a></ng-container>
+      <ng-template #plain>{{c.name}}</ng-template>
+    </li>
+  </ul>
+</section>

@@ -1,0 +1,9 @@
+<div class="card project-card">
+  <div style="margin-bottom:8px">
+    <span *ngFor="let t of tags" class="pill">{{t}}</span>
+  </div>
+  <h2 class="h2">{{title}}</h2>
+  <div class="project-thumb"></div>
+  <p class="lead" style="margin:6px 0 14px">{{desc}}</p>
+  <a class="btn" [href]="link" target="_blank">View Project <i class="fa-solid fa-arrow-right"></i></a>
+</div>

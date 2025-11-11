@@ -1,0 +1,4 @@
+:host{display:block}
+.right-scroll{scrollbar-width:thin}
+.right-scroll::-webkit-scrollbar{width:8px}
+.right-scroll::-webkit-scrollbar-thumb{background:#d1d5db;border-radius:8px}

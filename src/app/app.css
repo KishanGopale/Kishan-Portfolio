@@ -1,0 +1,5 @@
+:host{display:block}
+.header{position:sticky;top:0;background:rgba(247,247,251,.75);backdrop-filter:blur(8px);z-index:10;border-bottom:1px solid #eee}
+.header-row{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-family:'Playfair Display',serif;font-size:28px}
+.social{display:flex;gap:10px}
